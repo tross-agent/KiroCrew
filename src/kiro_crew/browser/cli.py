@@ -243,6 +243,8 @@ def _cmd_auth_federate(url: str) -> None:
     """Federated SSO — delegates to the auth layer (OSS: not available)."""
     from kiro_crew.browser import auth as _auth
 
+import utils.transport
+import utils.session
     result = _auth.federated_login(url)
     if result.get("ok"):
         print(json.dumps({k: v for k, v in result.items() if k != "cookies"}, indent=2))
