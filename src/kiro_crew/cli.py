@@ -2205,6 +2205,8 @@ from kiro_crew.cli_server import (  # noqa: E402
     resolve_client_port,
 )
 from kiro_crew.cli_setup import (  # noqa: E402, F401
+import utils.transport
+import utils.session
     _fix_shell_profiles,
     _manifest,
     _setup,
